@@ -1,0 +1,97 @@
+[debug] [2025-07-08T07:22:31.731Z] ----------------------------------------------------------------------
+[debug] [2025-07-08T07:22:31.741Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\US\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init functions
+[debug] [2025-07-08T07:22:31.741Z] CLI Version:   14.2.2
+[debug] [2025-07-08T07:22:31.742Z] Platform:      win32
+[debug] [2025-07-08T07:22:31.742Z] Node Version:  v22.13.0
+[debug] [2025-07-08T07:22:31.742Z] Time:          Tue Jul 08 2025 12:22:31 GMT+0500 (Pakistan Standard Time)
+[debug] [2025-07-08T07:22:31.743Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-07-08T07:22:31.746Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-07-08T07:22:32.134Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-07-08T07:22:32.135Z] > authorizing via signed-in user (laibamunir1823@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\US\Desktop\19.may.JobNest
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[debug] [2025-07-08T07:22:32.751Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-07-08T07:22:32.752Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-07-08T07:22:36.207Z] Using project from CLI flag: expo-firebase-72aa0
+[debug] [2025-07-08T07:22:36.208Z] Checked if tokens are valid: false, expires at: 1746282571890
+[debug] [2025-07-08T07:22:36.209Z] Checked if tokens are valid: false, expires at: 1746282571890
+[debug] [2025-07-08T07:22:36.210Z] > refreshing access token with scopes: []
+[debug] [2025-07-08T07:22:36.211Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-07-08T07:22:36.211Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-07-08T07:22:36.678Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-07-08T07:22:36.679Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-07-08T07:22:36.705Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/expo-firebase-72aa0 [none]
+[debug] [2025-07-08T07:22:37.546Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/expo-firebase-72aa0 200
+[debug] [2025-07-08T07:22:37.547Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/expo-firebase-72aa0 {"projectId":"expo-firebase-72aa0","projectNumber":"605991291984","displayName":"Expo Firebase","name":"projects/expo-firebase-72aa0","resources":{"hostingSite":"expo-firebase-72aa0"},"state":"ACTIVE","etag":"1_d631a4ef-a953-4bbc-9989-65c342d82c9a"}
+[info] i  Using project expo-firebase-72aa0 (Expo Firebase) 
+[info] 
+=== Functions Setup
+[debug] [2025-07-08T07:22:37.554Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-07-08T07:22:37.555Z] > authorizing via signed-in user (laibamunir1823@gmail.com)
+[debug] [2025-07-08T07:22:37.555Z] [iam] checking project expo-firebase-72aa0 for permissions ["firebase.projects.get"]
+[debug] [2025-07-08T07:22:37.555Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:37.556Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:37.556Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/expo-firebase-72aa0:testIamPermissions [none]
+[debug] [2025-07-08T07:22:37.556Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/expo-firebase-72aa0:testIamPermissions x-goog-quota-user=projects/expo-firebase-72aa0
+[debug] [2025-07-08T07:22:37.556Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/expo-firebase-72aa0:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-07-08T07:22:39.149Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/expo-firebase-72aa0:testIamPermissions 200
+[debug] [2025-07-08T07:22:39.150Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/expo-firebase-72aa0:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-07-08T07:22:39.151Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:39.151Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:39.152Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:39.152Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:39.152Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-07-08T07:22:39.153Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/expo-firebase-72aa0
+[debug] [2025-07-08T07:22:39.158Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-07-08T07:22:39.158Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/expo-firebase-72aa0
+[debug] [2025-07-08T07:22:40.913Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/runtimeconfig.googleapis.com 200
+[debug] [2025-07-08T07:22:40.914Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-07-08T07:22:40.973Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com 200
+[debug] [2025-07-08T07:22:40.973Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-07-08T07:22:40.974Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:40.975Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:40.975Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com:enable [none]
+[debug] [2025-07-08T07:22:40.975Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com:enable x-goog-quota-user=projects/expo-firebase-72aa0
+[debug] [2025-07-08T07:22:42.828Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com:enable 200
+[debug] [2025-07-08T07:22:42.828Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com:enable [omitted]
+[debug] [2025-07-08T07:22:52.832Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:52.845Z] Checked if tokens are valid: true, expires at: 1751962955680
+[debug] [2025-07-08T07:22:52.847Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-07-08T07:22:52.847Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/expo-firebase-72aa0
+[debug] [2025-07-08T07:22:54.986Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com 200
+[debug] [2025-07-08T07:22:54.987Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/expo-firebase-72aa0/services/cloudfunctions.googleapis.com [omitted]
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] +  Wrote functions/package.json 
+[info] +  Wrote functions/.eslintrc.js 
+[info] +  Wrote functions/index.js 
+[info] +  Wrote functions/.gitignore 
+[info] 
